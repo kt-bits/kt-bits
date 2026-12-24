@@ -1,16 +1,20 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kt-bits/kt-bits/main/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/kt-bits/kt-bits/main/banner-light.svg" width="100%" alt="Kartikay Tripathi. Biology and Computer Science, BITS Pilani.">
+</picture>
 
-<!--
-**kt-bits/kt-bits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm in the third year of a dual degree at BITS Pilani, and I build things in Python and JavaScript.
 
-Here are some ideas to get you started:
+**[RankReach](https://rankreach.pages.dev)**<br>
+Type your JEE, BITSAT or state exam rank and see which engineering colleges you can get, with your chance at each one. It covers 33 counsellings. [Code](https://github.com/kt-bits/college-finder)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[foldtriage](https://github.com/kt-bits/foldtriage)**<br>
+Ranks a folder of predicted protein structures, so you open twenty of them instead of two thousand.
+
+**[Traffic violation detection](https://github.com/kt-bits/Traffic_violation_project)**<br>
+Finds missing helmets and seatbelts, triple riding, phone use and speeding in road video.
+
+**[Speed from one camera](https://github.com/kt-bits/Speed_detection_using_homography)**<br>
+Works out how fast each vehicle is going from a single fixed camera.
+
+Email: [kartikay1806@gmail.com](mailto:kartikay1806@gmail.com)
